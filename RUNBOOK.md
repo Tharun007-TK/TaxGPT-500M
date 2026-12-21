@@ -95,7 +95,7 @@ s3://taxgpt-.../
 
 ## Step 4 — Optional free CPU test (laptop)
 
-About 4 minutes on CPU, with synthetic data:
+About 5–15 minutes on CPU, depending on the machine, with synthetic data:
 
 ```bash
 cd TaxGPT-500M
