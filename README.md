@@ -33,15 +33,4 @@ python tests/make_synthetic_shards.py
 python train/train.py --config train/configs/tiny-cpu.json
 ```
 
-## First push
-
-```bash
-cd TaxGPT-500M
-git init -b main
-git add .
-git commit -m "TaxGPT-500M: AWS pipeline, data prep, Llama-style model, trainer, eval"
-git remote add origin https://github.com/Tharun007-TK/TaxGPT-500M.git
-git push -u origin main
-```
-
 Not tax or legal advice. This is a base language model for research.

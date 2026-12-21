@@ -28,7 +28,7 @@ Work through the steps in order. Each step ends with a **✅ check**. Don't move
 - *Optional:* AWS CLI v2 plus the Session Manager plugin, if you'd rather use your own terminal than CloudShell.
 - A **Hugging Face write token** (step 9) and, optionally, a W&B account for training charts.
 
-**Do now:** create the GitHub repo `TaxGPT-500M` and push this folder as its root (commands in `README.md`). Every machine (CloudShell included) gets the code with `git clone`.
+The code lives at <https://github.com/Tharun007-TK/TaxGPT-500M>. Every machine (CloudShell included) gets it with `git clone`.
 
 ---
 
