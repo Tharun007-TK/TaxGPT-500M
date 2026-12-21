@@ -1,0 +1,8 @@
+# CPU data-prep box (and your laptop, optionally)
+numpy>=1.26
+tiktoken>=0.7
+datasets>=3.0
+huggingface_hub>=0.25
+pyarrow>=15
+datasketch>=1.6
+tqdm

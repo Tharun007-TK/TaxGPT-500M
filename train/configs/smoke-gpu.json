@@ -1,0 +1,11 @@
+{
+  "model": "smoke",
+  "data_root": "/opt/dlami/nvme/shards",
+  "out_dir": "/opt/dlami/nvme/run-smoke",
+  "s3_uri": "s3://REPLACE_BUCKET/runs/smoke",
+  "seq_len": 1024, "micro_batch": 16, "grad_accum": 4,
+  "total_tokens": 2e7,
+  "lr": 1e-3, "min_lr": 1e-4, "warmup_steps": 30, "decay_frac": 0.2,
+  "eval_every": 100, "ckpt_every": 100, "keep_milestones_every": 0,
+  "compile": true, "max_hours": 1, "spot": true
+}

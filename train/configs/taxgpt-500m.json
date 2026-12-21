@@ -1,0 +1,13 @@
+{
+  "model": "taxgpt-500m",
+  "data_root": "/opt/dlami/nvme/shards",
+  "out_dir": "/opt/dlami/nvme/run",
+  "s3_uri": "s3://REPLACE_BUCKET/runs/taxgpt-500m",
+  "mixture":        {"fineweb": 0.85, "legal": 0.10, "gst": 0.05},
+  "anneal_mixture": {"fineweb": 0.65, "legal": 0.10, "gst": 0.10, "gst_hq": 0.15},
+  "seq_len": 2048, "micro_batch": 8, "grad_accum": 32,
+  "total_tokens": 10e9,
+  "lr": 3e-4, "min_lr": 3e-5, "warmup_steps": 700, "decay_frac": 0.10,
+  "eval_every": 500, "ckpt_every": 500, "keep_milestones_every": 5000,
+  "compile": true, "max_hours": 40, "spot": false
+}

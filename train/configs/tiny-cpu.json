@@ -1,0 +1,11 @@
+{
+  "model": "tiny",
+  "data_root": "./local_test/shards",
+  "out_dir": "./local_test/run",
+  "s3_uri": "",
+  "seq_len": 128, "micro_batch": 8, "grad_accum": 2,
+  "total_tokens": 409600,
+  "lr": 2e-3, "min_lr": 2e-4, "warmup_steps": 20, "decay_frac": 0.2,
+  "eval_every": 50, "eval_batches": 4, "log_every": 10, "ckpt_every": 50, "keep_milestones_every": 0,
+  "compile": false, "device": "cpu", "max_hours": 0.5
+}

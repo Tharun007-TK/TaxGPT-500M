@@ -1,0 +1,8 @@
+# GPU box: the Deep Learning AMI already provides torch + CUDA; do NOT reinstall torch
+numpy>=1.26
+tiktoken>=0.7
+transformers>=4.45
+safetensors>=0.4
+datasets>=3.0
+huggingface_hub>=0.25
+datasketch>=1.6

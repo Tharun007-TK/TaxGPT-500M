@@ -1,0 +1,9 @@
+# Only for scraping + PDF extraction (step 5d), on the CPU prep box
+requests
+beautifulsoup4
+pdfplumber
+pdf2image
+datasketch
+paddleocr
+paddlepaddle
+# pytesseract   # if you use --ocr-engine tesseract (also: sudo apt-get install -y tesseract-ocr poppler-utils)
